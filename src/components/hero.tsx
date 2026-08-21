@@ -9,7 +9,7 @@ export function Hero() {
         <div className="mb-6 flex justify-center">
           <div className="relative h-32 w-32 overflow-hidden rounded-full border-4 border-blue-500/20 shadow-2xl">
             <img
-              src="/placeholder.jpg"
+              src="/profile_pic.jpg"
               alt="John Doe"
               className="h-full w-full object-cover"
               onError={(e) => {
