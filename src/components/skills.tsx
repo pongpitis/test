@@ -60,7 +60,7 @@ export function Skills() {
                       <span className="text-gray-700 dark:text-gray-300">
                         {skill.name}
                       </span>
-                      <span className="text-sm font-medium text-blue-600 dark:text-blue-400">
+                      <span className="text-sm font-medium text-violet-600 dark:text-violet-400">
                         {skill.level}
                       </span>
                     </div>
@@ -68,10 +68,10 @@ export function Skills() {
                       <div
                         className={`h-full rounded-full ${
                           skill.level === "Expert"
-                            ? "bg-blue-600 dark:bg-blue-500"
+                            ? "bg-violet-600 dark:bg-violet-500"
                             : skill.level === "Advanced"
-                              ? "bg-blue-500 dark:bg-blue-400"
-                              : "bg-blue-400 dark:bg-blue-300"
+                              ? "bg-violet-500 dark:bg-violet-400"
+                              : "bg-violet-400 dark:bg-violet-300"
                         }`}
                         style={{
                           width:

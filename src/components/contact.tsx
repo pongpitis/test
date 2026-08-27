@@ -20,7 +20,7 @@ export function Contact() {
               </h3>
               <div className="space-y-6">
                 <div className="flex items-start gap-4">
-                  <div className="flex h-10 w-10 flex-shrink-0 items-center justify-center rounded-full bg-blue-100 text-blue-600 dark:bg-blue-900/30 dark:text-blue-400">
+                  <div className="flex h-10 w-10 flex-shrink-0 items-center justify-center rounded-full bg-violet-100 text-violet-600 dark:bg-violet-900/30 dark:text-violet-400">
                     <svg
                       className="h-5 w-5"
                       fill="none"
@@ -41,7 +41,7 @@ export function Contact() {
                     </p>
                     <a
                       href="mailto:hello@johndoe.com"
-                      className="text-blue-600 hover:underline dark:text-blue-400"
+                      className="text-violet-600 hover:underline dark:text-violet-400"
                     >
                       hello@johndoe.com
                     </a>
@@ -49,7 +49,7 @@ export function Contact() {
                 </div>
 
                 <div className="flex items-start gap-4">
-                  <div className="flex h-10 w-10 flex-shrink-0 items-center justify-center rounded-full bg-blue-100 text-blue-600 dark:bg-blue-900/30 dark:text-blue-400">
+                  <div className="flex h-10 w-10 flex-shrink-0 items-center justify-center rounded-full bg-violet-100 text-violet-600 dark:bg-violet-900/30 dark:text-violet-400">
                     <svg
                       className="h-5 w-5"
                       fill="none"
@@ -70,7 +70,7 @@ export function Contact() {
                     </p>
                     <a
                       href="tel:+1234567890"
-                      className="text-blue-600 hover:underline dark:text-blue-400"
+                      className="text-violet-600 hover:underline dark:text-violet-400"
                     >
                       +1 (234) 567-890
                     </a>
@@ -78,7 +78,7 @@ export function Contact() {
                 </div>
 
                 <div className="flex items-start gap-4">
-                  <div className="flex h-10 w-10 flex-shrink-0 items-center justify-center rounded-full bg-blue-100 text-blue-600 dark:bg-blue-900/30 dark:text-blue-400">
+                  <div className="flex h-10 w-10 flex-shrink-0 items-center justify-center rounded-full bg-violet-100 text-violet-600 dark:bg-violet-900/30 dark:text-violet-400">
                     <svg
                       className="h-5 w-5"
                       fill="none"
@@ -122,7 +122,7 @@ export function Contact() {
                 <input
                   type="text"
                   id="name"
-                  className="block w-full rounded-lg border border-gray-300 px-4 py-2 focus:border-blue-500 focus:ring-blue-500 dark:border-gray-700 dark:bg-zinc-800 dark:text-white dark:placeholder-gray-400"
+                  className="block w-full rounded-lg border border-gray-300 px-4 py-2 focus:border-violet-500 focus:ring-violet-500 dark:border-gray-700 dark:bg-zinc-800 dark:text-white dark:placeholder-gray-400"
                   placeholder="Your name"
                   required
                 />
@@ -138,7 +138,7 @@ export function Contact() {
                 <input
                   type="email"
                   id="email"
-                  className="block w-full rounded-lg border border-gray-300 px-4 py-2 focus:border-blue-500 focus:ring-blue-500 dark:border-gray-700 dark:bg-zinc-800 dark:text-white dark:placeholder-gray-400"
+                  className="block w-full rounded-lg border border-gray-300 px-4 py-2 focus:border-violet-500 focus:ring-violet-500 dark:border-gray-700 dark:bg-zinc-800 dark:text-white dark:placeholder-gray-400"
                   placeholder="your.email@example.com"
                   required
                 />
@@ -154,7 +154,7 @@ export function Contact() {
                 <textarea
                   id="message"
                   rows={4}
-                  className="block w-full rounded-lg border border-gray-300 px-4 py-2 focus:border-blue-500 focus:ring-blue-500 dark:border-gray-700 dark:bg-zinc-800 dark:text-white dark:placeholder-gray-400"
+                  className="block w-full rounded-lg border border-gray-300 px-4 py-2 focus:border-violet-500 focus:ring-violet-500 dark:border-gray-700 dark:bg-zinc-800 dark:text-white dark:placeholder-gray-400"
                   placeholder="How can I help you?"
                   required
                 />
@@ -162,7 +162,7 @@ export function Contact() {
 
               <button
                 type="submit"
-                className="w-full rounded-lg bg-blue-600 px-4 py-3 font-medium text-white transition-colors hover:bg-blue-700 focus:outline-none focus:ring-2 focus:ring-blue-600 focus:ring-offset-2 dark:focus:ring-offset-black"
+                className="w-full rounded-lg bg-violet-600 px-4 py-3 font-medium text-white transition-colors hover:bg-violet-700 focus:outline-none focus:ring-2 focus:ring-violet-600 focus:ring-offset-2 dark:focus:ring-offset-black"
               >
                 Send Message
               </button>

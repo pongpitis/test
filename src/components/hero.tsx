@@ -7,7 +7,7 @@ export function Hero() {
     <section className="flex flex-col items-center justify-center py-20 sm:py-32">
       <div className="container mx-auto px-4 text-center">
         <div className="mb-6 flex justify-center">
-          <div className="relative h-32 w-32 overflow-hidden rounded-full border-4 border-blue-500/20 shadow-2xl">
+          <div className="relative h-32 w-32 overflow-hidden rounded-full border-4 border-violet-500/20 shadow-2xl">
             <img
               src="/profile_pic.jpg"
               alt="John Doe"
@@ -20,7 +20,7 @@ export function Hero() {
         </div>
 
         <h1 className="mb-6 text-4xl font-bold tracking-tight text-gray-900 sm:text-6xl dark:text-white">
-          Hi, I'm <span className="text-blue-600 dark:text-blue-400">John Doe</span>
+          Hi, I'm <span className="text-violet-600 dark:text-violet-400">John Doe</span>
           <br />
           Software Developer
         </h1>
@@ -34,7 +34,7 @@ export function Hero() {
         <div className="flex flex-col gap-4 sm:flex-row sm:justify-center">
           <Link
             href="#projects"
-            className="inline-flex h-12 items-center justify-center rounded-full bg-blue-600 px-8 font-medium text-white transition-colors hover:bg-blue-700 focus:outline-none focus:ring-2 focus:ring-blue-600 focus:ring-offset-2 dark:focus:ring-offset-black"
+            className="inline-flex h-12 items-center justify-center rounded-full bg-violet-600 px-8 font-medium text-white transition-colors hover:bg-violet-700 focus:outline-none focus:ring-2 focus:ring-violet-600 focus:ring-offset-2 dark:focus:ring-offset-black"
           >
             View My Work
           </Link>
@@ -51,7 +51,7 @@ export function Hero() {
             href="https://github.com"
             target="_blank"
             rel="noopener noreferrer"
-            className="text-gray-500 hover:text-blue-600 dark:text-gray-400 dark:hover:text-blue-400"
+            className="text-gray-500 hover:text-violet-600 dark:text-gray-400 dark:hover:text-violet-400"
             aria-label="GitHub"
           >
             <svg className="h-8 w-8" fill="currentColor" viewBox="0 0 24 24">
@@ -66,7 +66,7 @@ export function Hero() {
             href="https://linkedin.com"
             target="_blank"
             rel="noopener noreferrer"
-            className="text-gray-500 hover:text-blue-700 dark:text-gray-400 dark:hover:text-blue-400"
+            className="text-gray-500 hover:text-violet-700 dark:text-gray-400 dark:hover:text-violet-400"
             aria-label="LinkedIn"
           >
             <svg className="h-8 w-8" fill="currentColor" viewBox="0 0 24 24">
@@ -77,7 +77,7 @@ export function Hero() {
             href="https://twitter.com"
             target="_blank"
             rel="noopener noreferrer"
-            className="text-gray-500 hover:text-blue-400 dark:text-gray-400 dark:hover:text-blue-400"
+            className="text-gray-500 hover:text-violet-400 dark:text-gray-400 dark:hover:text-violet-400"
             aria-label="Twitter"
           >
             <svg className="h-8 w-8" fill="currentColor" viewBox="0 0 24 24">

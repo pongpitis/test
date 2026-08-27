@@ -13,7 +13,7 @@ export function Footer() {
               href="https://github.com"
               target="_blank"
               rel="noopener noreferrer"
-              className="text-gray-500 hover:text-blue-600 dark:text-gray-400 dark:hover:text-blue-400"
+              className="text-gray-500 hover:text-violet-600 dark:text-gray-400 dark:hover:text-violet-400"
               aria-label="GitHub"
             >
               <svg
@@ -33,7 +33,7 @@ export function Footer() {
               href="https://linkedin.com"
               target="_blank"
               rel="noopener noreferrer"
-              className="text-gray-500 hover:text-blue-700 dark:text-gray-400 dark:hover:text-blue-400"
+              className="text-gray-500 hover:text-violet-700 dark:text-gray-400 dark:hover:text-violet-400"
               aria-label="LinkedIn"
             >
               <svg
@@ -49,7 +49,7 @@ export function Footer() {
               href="https://twitter.com"
               target="_blank"
               rel="noopener noreferrer"
-              className="text-gray-500 hover:text-blue-400 dark:text-gray-400 dark:hover:text-blue-400"
+              className="text-gray-500 hover:text-violet-400 dark:text-gray-400 dark:hover:text-violet-400"
               aria-label="Twitter"
             >
               <svg
