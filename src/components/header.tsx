@@ -2,6 +2,8 @@
 
 import { useState } from "react";
 import Link from "next/link";
+import { SignedInMenu, SignInButton } from "@/components/auth/SignInButton";
+import { useSession } from "@/contexts/SessionContext";
 
 const navLinks = [
   { name: "About", href: "#about" },
@@ -12,6 +14,7 @@ const navLinks = [
 
 export function Header() {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
+  const { user, isLoading } = useSession();
 
   const toggleMenu = () => setIsMenuOpen(!isMenuOpen);
 
@@ -35,6 +38,13 @@ export function Header() {
                 {link.name}
               </Link>
             ))}
+            {isLoading ? (
+              <div className="h-8 w-20 animate-pulse rounded-md bg-gray-200 dark:bg-gray-800" />
+            ) : user ? (
+              <SignedInMenu />
+            ) : (
+              <SignInButton />
+            )}
             <a
               href="https://github.com" // Replace with your GitHub
               target="_blank"
@@ -58,34 +68,35 @@ export function Header() {
           </nav>
 
           {/* Mobile Menu Button */}
-          <button
-            className="md:hidden flex h-10 w-10 items-center justify-center rounded-md hover:bg-gray-100 dark:hover:bg-gray-800"
-            onClick={toggleMenu}
-            aria-label="Toggle menu"
-          >
-            <svg
-              className="h-6 w-6 text-gray-600 dark:text-gray-300"
-              fill="none"
-              viewBox="0 0 24 24"
-              stroke="currentColor"
+          <div className="md:hidden flex h-10 w-10 items-center justify-center rounded-md hover:bg-gray-100 dark:hover:bg-gray-800">
+            <button
+              onClick={toggleMenu}
+              aria-label="Toggle menu"
             >
-              {isMenuOpen ? (
-                <path
-                  strokeLinecap="round"
-                  strokeLinejoin="round"
-                  strokeWidth={2}
-                  d="M6 18L18 6M6 6l12 12"
-                />
-              ) : (
-                <path
-                  strokeLinecap="round"
-                  strokeLinejoin="round"
-                  strokeWidth={2}
-                  d="M4 6h16M4 12h16M4 18h16"
-                />
-              )}
-            </svg>
-          </button>
+              <svg
+                className="h-6 w-6 text-gray-600 dark:text-gray-300"
+                fill="none"
+                viewBox="0 0 24 24"
+                stroke="currentColor"
+              >
+                {isMenuOpen ? (
+                  <path
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
+                    strokeWidth={2}
+                    d="M6 18L18 6M6 6l12 12"
+                  />
+                ) : (
+                  <path
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
+                    strokeWidth={2}
+                    d="M4 6h16M4 12h16M4 18h16"
+                  />
+                )}
+              </svg>
+            </button>
+          </div>
         </div>
       </div>
 
@@ -103,6 +114,15 @@ export function Header() {
                 {link.name}
               </Link>
             ))}
+            {isLoading ? (
+              <div className="h-8 w-20 animate-pulse rounded-md bg-gray-200 dark:bg-gray-800" />
+            ) : user ? (
+              <SignedInMenu />
+            ) : (
+              <div className="pt-4">
+                <SignInButton />
+              </div>
+            )}
           </div>
         </div>
       )}

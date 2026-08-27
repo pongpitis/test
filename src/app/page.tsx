@@ -6,6 +6,7 @@ import { Projects } from "../components/projects";
 import { Contact } from "../components/contact";
 import { Footer } from "../components/footer";
 import { Pet } from "../components/pet";
+import { Notes } from "../components/notes";
 
 export default function Home() {
   return (
@@ -15,6 +16,7 @@ export default function Home() {
         <Hero />
         <About />
         <Pet />
+        <Notes />
         <Skills />
         <Projects />
         <Contact />
