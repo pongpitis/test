@@ -47,13 +47,14 @@ export function Projects() {
           {projects.map((project, index) => (
             <article
               key={index}
-              className="group flex flex-col overflow-hidden rounded-2xl bg-white shadow-sm transition-all hover:shadow-lg dark:bg-zinc-900"
+              className="hover-lift animate-fade-up group flex flex-col overflow-hidden rounded-2xl border border-transparent bg-white shadow-sm dark:bg-zinc-900"
+              style={{ "--delay": `${index * 120}ms` } as React.CSSProperties}
             >
               <div className="relative h-48 overflow-hidden bg-gray-200 dark:bg-gray-800">
                 <img
                   src={project.image}
                   alt={project.title}
-                  className="h-full w-full object-cover transition-transform duration-300 group-hover:scale-105"
+                  className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-110 motion-reduce:group-hover:scale-100"
                   onError={(e) => {
                     (e.target as HTMLImageElement).src = "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 100'%3E%3Crect fill='%23F3F4F6' width='200' height='100'/%3E%3Ctext fill='%239CA3AF' font-family='sans-serif' font-size='12' x='50%25' y='50%25' text-anchor='middle' dy='.3em'%3EProject Image%3C/text%3E%3C/svg%3E";
                   }}
@@ -89,7 +90,7 @@ export function Projects() {
                   {project.tags.map((tag) => (
                     <span
                       key={tag}
-                      className="rounded-full bg-violet-50 px-3 py-1 text-sm font-medium text-violet-700 dark:bg-violet-900/30 dark:text-violet-300"
+                      className="rounded-full bg-teal-50 px-3 py-1 text-sm font-medium text-teal-800 dark:bg-teal-900/30 dark:text-teal-200"
                     >
                       {tag}
                     </span>

@@ -23,7 +23,7 @@ export function Header() {
       <div className="container mx-auto px-4">
         <div className="flex h-16 items-center justify-between">
           <Link href="/" className="text-xl font-bold text-gray-900 dark:text-white">
-            <span className="text-violet-600 dark:text-violet-400">John</span>
+            <span className="text-teal-700 dark:text-teal-300">John</span>
             <span className="text-gray-900 dark:text-white">Doe</span>
           </Link>
 
@@ -33,7 +33,7 @@ export function Header() {
               <Link
                 key={link.name}
                 href={link.href}
-                className="text-sm font-medium text-gray-600 transition-colors hover:text-violet-600 dark:text-gray-300 dark:hover:text-violet-400"
+                className="text-sm font-medium text-gray-600 transition-colors hover:text-teal-700 dark:text-gray-300 dark:hover:text-teal-300"
               >
                 {link.name}
               </Link>
@@ -49,7 +49,7 @@ export function Header() {
               href="https://github.com" // Replace with your GitHub
               target="_blank"
               rel="noopener noreferrer"
-              className="text-gray-600 hover:text-violet-600 dark:text-gray-300 dark:hover:text-violet-400"
+              className="text-gray-600 hover:text-teal-700 dark:text-gray-300 dark:hover:text-teal-300"
               aria-label="GitHub"
             >
               <svg
@@ -108,7 +108,7 @@ export function Header() {
               <Link
                 key={link.name}
                 href={link.href}
-                className="block text-base font-medium text-gray-600 hover:text-violet-600 dark:text-gray-300 dark:hover:text-violet-400"
+                className="block text-base font-medium text-gray-600 hover:text-teal-700 dark:text-gray-300 dark:hover:text-teal-300"
                 onClick={() => setIsMenuOpen(false)}
               >
                 {link.name}

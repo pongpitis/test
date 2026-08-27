@@ -4,14 +4,27 @@ import Link from "next/link";
 
 export function Hero() {
   return (
-    <section className="flex flex-col items-center justify-center py-20 sm:py-32">
+    <section className="relative isolate flex flex-col items-center justify-center overflow-hidden py-20 sm:py-32">
+      {/* Drifting colour fields. Decorative only. */}
+      <div aria-hidden className="pointer-events-none absolute inset-0 -z-10">
+        <div className="animate-drift absolute -top-24 left-1/4 h-72 w-72 rounded-full bg-teal-400/25 blur-3xl dark:bg-teal-500/20" />
+        <div
+          className="animate-drift absolute -right-16 top-1/3 h-80 w-80 rounded-full bg-cyan-400/20 blur-3xl dark:bg-cyan-500/15"
+          style={{ "--delay": "-6s" } as React.CSSProperties}
+        />
+        <div
+          className="animate-drift absolute bottom-0 left-0 h-64 w-64 rounded-full bg-emerald-400/20 blur-3xl dark:bg-emerald-500/15"
+          style={{ "--delay": "-12s" } as React.CSSProperties}
+        />
+      </div>
+
       <div className="container mx-auto px-4 text-center">
-        <div className="mb-6 flex justify-center">
-          <div className="relative h-32 w-32 overflow-hidden rounded-full border-4 border-violet-500/20 shadow-2xl">
+        <div className="animate-fade-up mb-6 flex justify-center">
+          <div className="group relative h-32 w-32 overflow-hidden rounded-full border-4 border-teal-500/30 shadow-2xl ring-4 ring-teal-500/10 transition-all duration-500 hover:scale-105 hover:border-teal-500/60 hover:ring-teal-500/25">
             <img
               src="/profile_pic.jpg"
               alt="John Doe"
-              className="h-full w-full object-cover"
+              className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-110"
               onError={(e) => {
                 (e.target as HTMLImageElement).src = "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect fill='%23E5E7EB' width='100' height='100'/%3E%3Ctext fill='%239CA3AF' font-family='sans-serif' font-size='10' x='50' y='50' text-anchor='middle' dy='.3em'%3EAvatar%3C/text%3E%3C/svg%3E";
               }}
@@ -19,39 +32,51 @@ export function Hero() {
           </div>
         </div>
 
-        <h1 className="mb-6 text-4xl font-bold tracking-tight text-gray-900 sm:text-6xl dark:text-white">
-          Hi, I'm <span className="text-violet-600 dark:text-violet-400">John Doe</span>
+        <h1
+          className="animate-fade-up mb-6 text-4xl font-bold tracking-tight text-gray-900 sm:text-6xl dark:text-white"
+          style={{ "--delay": "80ms" } as React.CSSProperties}
+        >
+          Hi, I'm <span className="text-sheen">John Doe</span>
           <br />
           Software Developer
         </h1>
 
-        <p className="mb-8 max-w-2xl text-lg text-gray-600 dark:text-gray-300">
+        <p
+          className="animate-fade-up mb-8 max-w-2xl text-lg text-gray-600 dark:text-gray-300"
+          style={{ "--delay": "160ms" } as React.CSSProperties}
+        >
           I build accessible, pixel-perfect, and performant web applications.
           <br className="hidden sm:block" />
           Specializing in React, Next.js, and modern web technologies.
         </p>
 
-        <div className="flex flex-col gap-4 sm:flex-row sm:justify-center">
+        <div
+          className="animate-fade-up flex flex-col gap-4 sm:flex-row sm:justify-center"
+          style={{ "--delay": "240ms" } as React.CSSProperties}
+        >
           <Link
             href="#projects"
-            className="inline-flex h-12 items-center justify-center rounded-full bg-violet-600 px-8 font-medium text-white transition-colors hover:bg-violet-700 focus:outline-none focus:ring-2 focus:ring-violet-600 focus:ring-offset-2 dark:focus:ring-offset-black"
+            className="inline-flex h-12 items-center justify-center rounded-full bg-teal-700 px-8 font-medium text-white shadow-lg shadow-teal-700/25 transition-all duration-300 hover:-translate-y-0.5 hover:bg-teal-800 hover:shadow-xl hover:shadow-teal-700/40 focus:outline-none focus:ring-2 focus:ring-teal-700 focus:ring-offset-2 motion-reduce:hover:translate-y-0 dark:focus:ring-offset-black"
           >
             View My Work
           </Link>
           <Link
             href="#contact"
-            className="inline-flex h-12 items-center justify-center rounded-full border border-gray-300 bg-white px-8 font-medium text-gray-700 transition-colors hover:bg-gray-50 dark:border-gray-700 dark:bg-black dark:text-gray-300 dark:hover:bg-gray-900"
+            className="inline-flex h-12 items-center justify-center rounded-full border border-gray-300 bg-white px-8 font-medium text-gray-700 transition-all duration-300 hover:-translate-y-0.5 hover:border-teal-500/60 hover:bg-gray-50 hover:shadow-lg motion-reduce:hover:translate-y-0 dark:border-gray-700 dark:bg-black dark:text-gray-300 dark:hover:bg-gray-900"
           >
             Contact Me
           </Link>
         </div>
 
-        <div className="mt-12 flex gap-6 justify-center">
+        <div
+          className="animate-fade-up mt-12 flex gap-6 justify-center"
+          style={{ "--delay": "320ms" } as React.CSSProperties}
+        >
           <a
             href="https://github.com"
             target="_blank"
             rel="noopener noreferrer"
-            className="text-gray-500 hover:text-violet-600 dark:text-gray-400 dark:hover:text-violet-400"
+            className="inline-flex text-gray-500 transition-all duration-300 hover:-translate-y-1 hover:text-teal-700 hover:drop-shadow-[0_0_12px_rgb(15_118_110/0.55)] motion-reduce:hover:translate-y-0 dark:text-gray-400 dark:hover:text-teal-300"
             aria-label="GitHub"
           >
             <svg className="h-8 w-8" fill="currentColor" viewBox="0 0 24 24">
@@ -66,7 +91,7 @@ export function Hero() {
             href="https://linkedin.com"
             target="_blank"
             rel="noopener noreferrer"
-            className="text-gray-500 hover:text-violet-700 dark:text-gray-400 dark:hover:text-violet-400"
+            className="inline-flex text-gray-500 transition-all duration-300 hover:-translate-y-1 hover:text-teal-700 hover:drop-shadow-[0_0_12px_rgb(15_118_110/0.55)] motion-reduce:hover:translate-y-0 dark:text-gray-400 dark:hover:text-teal-300"
             aria-label="LinkedIn"
           >
             <svg className="h-8 w-8" fill="currentColor" viewBox="0 0 24 24">
@@ -77,7 +102,7 @@ export function Hero() {
             href="https://twitter.com"
             target="_blank"
             rel="noopener noreferrer"
-            className="text-gray-500 hover:text-violet-400 dark:text-gray-400 dark:hover:text-violet-400"
+            className="inline-flex text-gray-500 transition-all duration-300 hover:-translate-y-1 hover:text-teal-700 hover:drop-shadow-[0_0_12px_rgb(15_118_110/0.55)] motion-reduce:hover:translate-y-0 dark:text-gray-400 dark:hover:text-teal-300"
             aria-label="Twitter"
           >
             <svg className="h-8 w-8" fill="currentColor" viewBox="0 0 24 24">
