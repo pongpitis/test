@@ -39,3 +39,7 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# ml-demo generated artifacts (regenerate with train_and_evaluate.py)
+/ml-demo/output/
+/ml-demo/__pycache__/
